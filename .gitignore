@@ -1,1 +1,6 @@
 .DS_Store
+
+# Copias que genera Clop junto a los WebP
+cafelondono/img/**/*.png
+cafelondono/img/**/*.jpeg
+cafelondono/img/**/*.jpg
