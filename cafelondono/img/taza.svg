@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28" color="#391D16" role="img" aria-labelledby="title desc">
+  <title id="title">Los Londoño · Taza</title>
+  <desc id="desc">Los Londoño · Taza</desc>
+  <g id="cup" fill="none" stroke="#391D16" stroke-linecap="round" stroke-linejoin="round" transform="translate(-45 -0.2)">
+    <path stroke-width="1.16" d="M57.1 11.3c4 .03 7.75-1.02 6.48-3.22-.78-1.34-3.85-2.12-4.48-3.58-.46-1.07.25-2.16 1.82-2.97" />
+    <path stroke-width="1.16" d="M50.9 14.23c.18-1.17 3.57-2.08 7.68-2.08 2.18 0 4.07.21 5.53.62 1.1.32 1.78.77 1.78 1.28 0 1.14-3.06 2.04-7.34 2.04-2.45 0-4.61-.29-5.92-.75" />
+    <path stroke-width="1.24" d="M50.9 14.23c.28 3.18 1.42 5.79 3.87 7.16 2.11 1.17 5.46 1.17 7.57 0 2.45-1.37 3.35-3.74 3.55-7.34" />
+    <path stroke-width="1.14" d="M65.86 15.08c2.5-.84 3.8-.32 3.67 1.05-.14 1.48-2.01 2.48-4.62 2.6" />
+    <path stroke-width="1.13" d="M51.24 19.17c-1.81.44-2.84 1.06-2.84 1.78 0 1.63 4.59 2.95 10.55 2.95 5.83 0 10.47-1.28 10.47-2.94 0-.47-.44-.88-1.22-1.27" />
+  </g>
+</svg>
